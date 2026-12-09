@@ -1,11 +1,11 @@
 {
-  "token_expired": false,
+  "token_expired": true,
   "token_source": "context.json",
-  "follow_refreshed": true,
-  "updated_at": "2026-12-09T01:37:45.767606+00:00",
+  "follow_refreshed": false,
+  "updated_at": "2026-12-09T14:25:46.125690+00:00",
   "shops": 172,
-  "products": 23704,
+  "products": 31447,
   "blocked_shops": 0,
-  "chunks": 4,
-  "build_time": 1796780267
+  "chunks": 5,
+  "build_time": 1796826348
 }
