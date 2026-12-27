@@ -18,33 +18,24 @@ h1{font-size:28px;margin:8px 0 2px}h2{font-size:20px;margin:28px 0 10px}
 .item{padding:12px 0;border-bottom:1px solid #eef0f3}.item:last-child{border:0}
 .item .t{font-weight:700;font-size:17px}.item .r{color:#4b5563;font-size:15px}
 .qty{color:#b91c1c;font-weight:800}
-input{font-size:18px;padding:12px;width:100%;border:1px solid #d1d5db;border-radius:10px;margin:12px 0}
-button{font-size:17px;padding:12px 28px;min-height:48px;border:0;border-radius:10px;background:#1a1d21;color:#fff;cursor:pointer}
 .err{color:#b91c1c}
 </style></head><body><div class="wrap">
-<div id="gate"><h1>库存洞察</h1><div class="sub">公司库存数据，输入口令查看。数据加密存放，口令不对解不开。</div>
-<input id="pw" type="password" placeholder="口令" autocomplete="current-password">
-<button onclick="unlock()">打开</button><div class="err" id="err"></div></div>
-<div id="app" style="display:none"></div>
+<div id="app"><h1>库存洞察</h1><div class="sub">加载中…</div></div>
 </div><script>
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function unlock(){
- const pw=document.getElementById("pw").value,err=document.getElementById("err");err.textContent="解密中…";
+async function load(){
  try{
-  let r=await fetch("https://cdn.jsdelivr.net/gh/wsxvg/WD-shop@main/inv-k8x3m9q2/data.enc.json",{cache:"no-store"});
-  if(!r.ok)throw 0;let e=await r.json();
-  let km=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
-  let key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(e.salt),iterations:e.iter,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["decrypt"]);
-  let pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(e.iv)},key,b64(e.data));
-  render(JSON.parse(new TextDecoder().decode(pt)));
-  sessionStorage.setItem("invpw",pw);
- }catch(x){err.textContent="口令不对，或数据还没同步。"}
+  let r=await fetch("https://cdn.jsdelivr.net/gh/wsxvg/WD-shop@main/inv-k8x3m9q2/data.json",{cache:"no-store"});
+  if(!r.ok)throw 0;
+  render(await r.json());
+ }catch(x){
+  try{let r=await fetch("data.json",{cache:"no-store"});render(await r.json());}
+  catch(y){document.getElementById("app").innerHTML="<h1>库存洞察</h1><div class=err>数据还没同步，稍后再打开。</div>"}
+ }
 }
 function bars(rows,max){return rows.map(r=>`<div class="row"><div class="n">${esc(r.name)}</div><div class="bar"><i style="width:${Math.max(2,r.qty/max*100)}%"></i></div><div class="v"><b>${r.qty.toLocaleString()}</b> 个</div></div>`).join("")}
 function render(d){
- document.getElementById("gate").style.display="none";
- const app=document.getElementById("app");app.style.display="block";
+ const app=document.getElementById("app");
  app.innerHTML=`<h1>库存洞察</h1><div class="sub">更新于 ${new Date(d.asOf).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})}</div>
  <div class="big">${d.restock.length} 条优先补货</div><div class="sub">另有 ${d.restockRestCount} 条较轻提醒 · 全库 <b>${d.totals.totalQty.toLocaleString()}</b> 个 · ${d.totals.stockedSkuCount.toLocaleString()} 种在库 · ${d.totals.warehouseCount} 个货位</div>
  <h2>我的看法</h2><div class="card verdict">${d.verdict.map(v=>`<p>${esc(v)}</p>`).join("")}</div>
@@ -57,6 +48,5 @@ function render(d){
  <h2>卖得快的（流水还少）</h2><div class="sub">销售出库共 ${d.sales.rows} 笔、${d.sales.qty} 个，近30天 ${d.sales.last30Qty} 个</div>
  <div class="card">${d.sales.top.map(x=>`<div class="item"><div class="t">${esc(x.spec)} ${esc(x.brand)} · 出 ${x.qtyOut} 个</div><div class="r">还剩 ${x.stockQty} 个 · ${x.times} 次</div></div>`).join("")}</div>`;
 }
-let saved=sessionStorage.getItem("invpw");if(saved){document.getElementById("pw").value=saved;unlock()}
-document.getElementById("pw").addEventListener("keydown",e=>{if(e.key==="Enter")unlock()});
+load();
 </script></body></html>

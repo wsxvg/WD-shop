@@ -1,0 +1,1022 @@
+{
+ "asOf": "2026-12-27T13:46:58.773Z",
+ "totals": {
+  "bigGe100": 39,
+  "brandCount": 81,
+  "longTailLe5": 754,
+  "longTailLe5Qty": 2099,
+  "skuCount": 1431,
+  "stockedSkuCount": 1426,
+  "totalQty": 20256,
+  "warehouseCount": 96,
+  "zeroStockCount": 5
+ },
+ "verdict": [
+  "全库 20,256 个、1,426 种在库。NSK 占 30%（6,108 个），62深沟 是最大系列（3,684 个），家底压在这两头。",
+  "销售出库流水还只有 16 笔、75 个（导入和调拨不算卖），现在定「谁卖得快」还太早，我先盯结构断档；流水攒起来、每周快照对上，快慢会自动变准。",
+  "断档提醒 42 条，最靠前的是 6201 NSK、6202 C&U、6302 NSK。判断依据是跟同品牌同系列主力规格比，不是拍脑袋定标准，逐条在下面标要补还是不用补。",
+  "有 86 种货库存 ≥50 个却还没见过销售出库，合计 9,775 个（占全库 48%），最大的是 608 R10-2Z/C0/H3BW3 C&U 600 个。刚盘点导入不久，先观察别急着定性呆滞。",
+  "长尾很长：754 种货只剩 ≤5 个，占在库种数的 53%。另外安全库存和价格基本没录（1,431 种没价格），所以暂时算不了占用资金、也做不了安全库存预警——先把主力规格的价格录上，这块就能算了。"
+ ],
+ "restock": [
+  {
+   "allBrandQty": 350,
+   "base": "6201",
+   "brand": "NSK",
+   "key": "restock:NSK:6201",
+   "kind": "missing",
+   "qty": 0,
+   "reason": "NSK 的 62 系列里没有 6201，但全品牌 6201 有 350 个，这个号有人在备、NSK 断档。客户点名要 NSK 就会没货，先确认是不是常卖。",
+   "severity": 135,
+   "title": "6201 NSK"
+  },
+  {
+   "allBrandQty": 350,
+   "base": "6201",
+   "brand": "C&U",
+   "key": "restock:C&U:6201",
+   "kind": "missing",
+   "qty": 0,
+   "reason": "C&U 的 62 系列里没有 6201，但全品牌 6201 有 350 个，这个号有人在备、C&U 断档。客户点名要 C&U 就会没货，先确认是不是常卖。",
+   "severity": 135,
+   "title": "6201 C&U"
+  },
+  {
+   "allBrandQty": 283,
+   "base": "6202",
+   "brand": "C&U",
+   "key": "restock:C&U:6202",
+   "kind": "missing",
+   "qty": 0,
+   "reason": "C&U 的 62 系列里没有 6202，但全品牌 6202 有 283 个，这个号有人在备、C&U 断档。客户点名要 C&U 就会没货，先确认是不是常卖。",
+   "severity": 128.3,
+   "title": "6202 C&U"
+  },
+  {
+   "allBrandQty": 100,
+   "base": "6302",
+   "brand": "NSK",
+   "key": "restock:NSK:6302",
+   "kind": "missing",
+   "qty": 0,
+   "reason": "NSK 的 63 系列里没有 6302，但全品牌 6302 有 100 个，这个号有人在备、NSK 断档。客户点名要 NSK 就会没货，先确认是不是常卖。",
+   "severity": 110,
+   "title": "6302 NSK"
+  },
+  {
+   "allBrandQty": 80,
+   "base": "6000",
+   "brand": "NSK",
+   "key": "restock:NSK:6000",
+   "kind": "missing",
+   "qty": 0,
+   "reason": "NSK 的 60 系列里没有 6000，但全品牌 6000 有 80 个，这个号有人在备、NSK 断档。客户点名要 NSK 就会没货，先确认是不是常卖。",
+   "severity": 108,
+   "title": "6000 NSK"
+  },
+  {
+   "allBrandQty": 52,
+   "base": "6210",
+   "brand": "C&U",
+   "key": "restock:C&U:6210",
+   "kind": "missing",
+   "qty": 0,
+   "reason": "C&U 的 62 系列里没有 6210，但全品牌 6210 有 52 个，这个号有人在备、C&U 断档。客户点名要 C&U 就会没货，先确认是不是常卖。",
+   "severity": 105.2,
+   "title": "6210 C&U"
+  },
+  {
+   "allBrandQty": 31,
+   "base": "6215",
+   "brand": "NSK",
+   "key": "restock:NSK:6215",
+   "kind": "nearEmpty",
+   "qty": 1,
+   "reason": "NSK 6215 只剩 1 个（全品牌 31 个），同系列主力规格都在 211 个上下，这基本是见底了。",
+   "severity": 92,
+   "title": "6215 NSK"
+  },
+  {
+   "allBrandQty": 14,
+   "base": "6217",
+   "brand": "NSK",
+   "key": "restock:NSK:6217",
+   "kind": "nearEmpty",
+   "qty": 2,
+   "reason": "NSK 6217 只剩 2 个（全品牌 14 个），同系列主力规格都在 211 个上下，这基本是见底了。",
+   "severity": 90,
+   "title": "6217 NSK"
+  },
+  {
+   "allBrandQty": 12,
+   "base": "6318",
+   "brand": "NSK",
+   "key": "restock:NSK:6318",
+   "kind": "nearEmpty",
+   "qty": 2,
+   "reason": "NSK 6318 只剩 2 个（全品牌 12 个），同系列主力规格都在 87 个上下，这基本是见底了。",
+   "severity": 90,
+   "title": "6318 NSK"
+  },
+  {
+   "allBrandQty": 3,
+   "base": "6221",
+   "brand": "NSK",
+   "key": "restock:NSK:6221",
+   "kind": "thin",
+   "qty": 3,
+   "reason": "NSK 6221 有 3 个，而同系列主力小规格（6203~6206）中位约 211 个，它明显掉档。全品牌 6221 共 3 个。",
+   "severity": 77,
+   "title": "6221 NSK"
+  },
+  {
+   "allBrandQty": 3,
+   "base": "6222",
+   "brand": "NSK",
+   "key": "restock:NSK:6222",
+   "kind": "thin",
+   "qty": 3,
+   "reason": "NSK 6222 有 3 个，而同系列主力小规格（6203~6206）中位约 211 个，它明显掉档。全品牌 6222 共 3 个。",
+   "severity": 77,
+   "title": "6222 NSK"
+  },
+  {
+   "allBrandQty": 9,
+   "base": "6220",
+   "brand": "NSK",
+   "key": "restock:NSK:6220",
+   "kind": "thin",
+   "qty": 4,
+   "reason": "NSK 6220 有 4 个，而同系列主力小规格（6203~6206）中位约 211 个，它明显掉档。全品牌 6220 共 9 个。",
+   "severity": 76,
+   "title": "6220 NSK"
+  },
+  {
+   "allBrandQty": 5,
+   "base": "6218",
+   "brand": "NSK",
+   "key": "restock:NSK:6218",
+   "kind": "thin",
+   "qty": 5,
+   "reason": "NSK 6218 有 5 个，而同系列主力小规格（6203~6206）中位约 211 个，它明显掉档。全品牌 6218 共 5 个。",
+   "severity": 75,
+   "title": "6218 NSK"
+  },
+  {
+   "allBrandQty": 6,
+   "base": "6016",
+   "brand": "NSK",
+   "key": "restock:NSK:6016",
+   "kind": "thin",
+   "qty": 6,
+   "reason": "NSK 6016 有 6 个，而同系列主力小规格（6003~6006）中位约 209 个，它明显掉档。全品牌 6016 共 6 个。",
+   "severity": 74,
+   "title": "6016 NSK"
+  },
+  {
+   "allBrandQty": 12,
+   "base": "6315",
+   "brand": "NSK",
+   "key": "restock:NSK:6315",
+   "kind": "thin",
+   "qty": 6,
+   "reason": "NSK 6315 有 6 个，而同系列主力小规格（6303~6306）中位约 87 个，它明显掉档。全品牌 6315 共 12 个。",
+   "severity": 74,
+   "title": "6315 NSK"
+  },
+  {
+   "allBrandQty": 8,
+   "base": "6013",
+   "brand": "NSK",
+   "key": "restock:NSK:6013",
+   "kind": "thin",
+   "qty": 8,
+   "reason": "NSK 6013 有 8 个，而同系列主力小规格（6003~6006）中位约 209 个，它明显掉档。全品牌 6013 共 8 个。",
+   "severity": 72,
+   "title": "6013 NSK"
+  },
+  {
+   "allBrandQty": 195,
+   "base": "6206",
+   "brand": "C&U",
+   "key": "restock:C&U:6206",
+   "kind": "thin",
+   "qty": 8,
+   "reason": "C&U 6206 有 8 个，而同系列主力小规格（6203~6206）中位约 151 个，它明显掉档。全品牌 6206 共 195 个。",
+   "severity": 72,
+   "title": "6206 C&U"
+  },
+  {
+   "allBrandQty": 19,
+   "base": "6317",
+   "brand": "NSK",
+   "key": "restock:NSK:6317",
+   "kind": "thin",
+   "qty": 9,
+   "reason": "NSK 6317 有 9 个，而同系列主力小规格（6303~6306）中位约 87 个，它明显掉档。全品牌 6317 共 19 个。",
+   "severity": 71,
+   "title": "6317 NSK"
+  },
+  {
+   "allBrandQty": 336,
+   "base": "6005",
+   "brand": "NSK",
+   "key": "restock:NSK:6005DDU",
+   "kind": "variant",
+   "qty": 12,
+   "reason": "NSK 6005 的 ZZ 铁盖有 268 个，DDU 橡胶密封只剩 12 个。DDU 防尘防水更通用，这个偏科值得补一点。",
+   "severity": 70,
+   "title": "6005DDU NSK"
+  },
+  {
+   "allBrandQty": 138,
+   "base": "6006",
+   "brand": "NSK",
+   "key": "restock:NSK:6006DDU",
+   "kind": "variant",
+   "qty": 8,
+   "reason": "NSK 6006 的 ZZ 铁盖有 130 个，DDU 橡胶密封只剩 8 个。DDU 防尘防水更通用，这个偏科值得补一点。",
+   "severity": 70,
+   "title": "6006DDU NSK"
+  },
+  {
+   "allBrandQty": 195,
+   "base": "6206",
+   "brand": "NSK",
+   "key": "restock:NSK:6206DDU",
+   "kind": "variant",
+   "qty": 12,
+   "reason": "NSK 6206 的 ZZ 铁盖有 49 个，DDU 橡胶密封只剩 12 个。DDU 防尘防水更通用，这个偏科值得补一点。",
+   "severity": 70,
+   "title": "6206DDU NSK"
+  },
+  {
+   "allBrandQty": 28,
+   "base": "6212",
+   "brand": "NSK",
+   "key": "restock:NSK:6212",
+   "kind": "thin",
+   "qty": 11,
+   "reason": "NSK 6212 有 11 个，而同系列主力小规格（6203~6206）中位约 211 个，它明显掉档。全品牌 6212 共 28 个。",
+   "severity": 69,
+   "title": "6212 NSK"
+  },
+  {
+   "allBrandQty": 1,
+   "base": "6012",
+   "brand": "全品牌",
+   "key": "restock:ALL:6012",
+   "kind": "allBrandLow",
+   "qty": 1,
+   "reason": "6012 所有品牌加起来只有 1 个。要么是真冷门，要么该补一档——你确认它常不常卖，冷门就点「不用补」以后不再提醒。",
+   "severity": 69,
+   "title": "6012 全品牌"
+  },
+  {
+   "allBrandQty": 13,
+   "base": "6209",
+   "brand": "NSK",
+   "key": "restock:NSK:6209",
+   "kind": "thin",
+   "qty": 13,
+   "reason": "NSK 6209 有 13 个，而同系列主力小规格（6203~6206）中位约 211 个，它明显掉档。全品牌 6209 共 13 个。",
+   "severity": 67,
+   "title": "6209 NSK"
+  }
+ ],
+ "restockRestCount": 18,
+ "brands": [
+  {
+   "name": "NSK",
+   "qty": 6108,
+   "share": 0.3015402843601896,
+   "skuCount": 437
+  },
+  {
+   "name": "SKF",
+   "qty": 2365,
+   "share": 0.11675552922590836,
+   "skuCount": 216
+  },
+  {
+   "name": "W&Z",
+   "qty": 1781,
+   "share": 0.08792456556082148,
+   "skuCount": 21
+  },
+  {
+   "name": "C&U",
+   "qty": 1348,
+   "share": 0.06654818325434439,
+   "skuCount": 23
+  },
+  {
+   "name": "FBK",
+   "qty": 1016,
+   "share": 0.050157977883096366,
+   "skuCount": 47
+  },
+  {
+   "name": "NTN",
+   "qty": 807,
+   "share": 0.03984004739336493,
+   "skuCount": 22
+  },
+  {
+   "name": "HRB",
+   "qty": 765,
+   "share": 0.03776658767772512,
+   "skuCount": 48
+  },
+  {
+   "name": "FGJ",
+   "qty": 731,
+   "share": 0.03608807266982622,
+   "skuCount": 32
+  },
+  {
+   "name": "LK",
+   "qty": 688,
+   "share": 0.0339652448657188,
+   "skuCount": 46
+  },
+  {
+   "name": "无",
+   "qty": 532,
+   "share": 0.026263823064770937,
+   "skuCount": 34
+  },
+  {
+   "name": "其他71个品牌",
+   "qty": 4115,
+   "share": 0.2031496840442338,
+   "skuCount": 500
+  }
+ ],
+ "series": [
+  {
+   "name": "62深沟",
+   "qty": 3684,
+   "skuCount": 93
+  },
+  {
+   "name": "60深沟",
+   "qty": 2244,
+   "skuCount": 68
+  },
+  {
+   "name": "63深沟",
+   "qty": 2010,
+   "skuCount": 92
+  },
+  {
+   "name": "其他",
+   "qty": 1458,
+   "skuCount": 189
+  },
+  {
+   "name": "22调心滚子",
+   "qty": 1420,
+   "skuCount": 198
+  },
+  {
+   "name": "12调心球",
+   "qty": 1010,
+   "skuCount": 54
+  },
+  {
+   "name": "UCP带座",
+   "qty": 861,
+   "skuCount": 59
+  },
+  {
+   "name": "UCF带座",
+   "qty": 801,
+   "skuCount": 64
+  },
+  {
+   "name": "微型小径",
+   "qty": 794,
+   "skuCount": 7
+  },
+  {
+   "name": "UC带座",
+   "qty": 738,
+   "skuCount": 37
+  },
+  {
+   "name": "其他系列",
+   "qty": 5236,
+   "skuCount": 565
+  }
+ ],
+ "warehouses": [
+  {
+   "name": "A仓库",
+   "qty": 11627,
+   "share": 0.5740027646129542
+  },
+  {
+   "name": "B仓库",
+   "qty": 5965,
+   "share": 0.2944806477093207
+  },
+  {
+   "name": "A仓库·D库位",
+   "qty": 2116,
+   "share": 0.10446287519747235
+  },
+  {
+   "name": "C仓库",
+   "qty": 548,
+   "share": 0.027053712480252765
+  }
+ ],
+ "categories": [
+  {
+   "name": "轴承",
+   "qty": 19567,
+   "skuCount": 1326
+  },
+  {
+   "name": "三角带",
+   "qty": 548,
+   "skuCount": 83
+  },
+  {
+   "name": "紧定套",
+   "qty": 75,
+   "skuCount": 7
+  },
+  {
+   "name": "轴承座",
+   "qty": 52,
+   "skuCount": 8
+  },
+  {
+   "name": "不锈钢轴承",
+   "qty": 14,
+   "skuCount": 2
+  }
+ ],
+ "slowWatch": [
+  {
+   "brand": "C&U",
+   "category": "轴承",
+   "key": "slow:C&U:608 R10-2Z/C0/H3BW3",
+   "locations": [
+    {
+     "code": "A-008-03",
+     "qty": 600
+    }
+   ],
+   "qty": 600,
+   "spec": "608 R10-2Z/C0/H3BW3"
+  },
+  {
+   "brand": "W&Z",
+   "category": "轴承",
+   "key": "slow:W&Z:6201",
+   "locations": [
+    {
+     "code": "A-007-05",
+     "qty": 350
+    }
+   ],
+   "qty": 350,
+   "spec": "6201"
+  },
+  {
+   "brand": "W&Z",
+   "category": "轴承",
+   "key": "slow:W&Z:6202-RZ",
+   "locations": [
+    {
+     "code": "A-006-05",
+     "qty": 260
+    }
+   ],
+   "qty": 260,
+   "spec": "6202-RZ"
+  },
+  {
+   "brand": "NSK",
+   "category": "轴承",
+   "key": "slow:NSK:6304ZZCM",
+   "locations": [
+    {
+     "code": "A-008-04",
+     "qty": 150
+    },
+    {
+     "code": "A-001-05",
+     "qty": 43
+    },
+    {
+     "code": "B-001-02",
+     "qty": 35
+    }
+   ],
+   "qty": 228,
+   "spec": "6304ZZCM"
+  },
+  {
+   "brand": "SKF",
+   "category": "轴承",
+   "key": "slow:SKF:16101-2Z",
+   "locations": [
+    {
+     "code": "B-001-05",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "spec": "16101-2Z"
+  },
+  {
+   "brand": "NTN",
+   "category": "轴承",
+   "key": "slow:NTN:6808JRZZ/5K",
+   "locations": [
+    {
+     "code": "A仓库·D2库位",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "spec": "6808JRZZ/5K"
+  },
+  {
+   "brand": "W&Z",
+   "category": "轴承",
+   "key": "slow:W&Z:6003-RZ",
+   "locations": [
+    {
+     "code": "A-006-05",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "spec": "6003-RZ"
+  },
+  {
+   "brand": "NSK",
+   "category": "轴承",
+   "key": "slow:NSK:6004ZZC3E",
+   "locations": [
+    {
+     "code": "A-008-03",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "spec": "6004ZZC3E"
+  },
+  {
+   "brand": "NSK",
+   "category": "轴承",
+   "key": "slow:NSK:6205DDUCM",
+   "locations": [
+    {
+     "code": "A-001-03",
+     "qty": 107
+    },
+    {
+     "code": "A-001-04",
+     "qty": 91
+    }
+   ],
+   "qty": 198,
+   "spec": "6205DDUCM"
+  },
+  {
+   "brand": "C&U",
+   "category": "轴承",
+   "key": "slow:C&U:6203 RZ",
+   "locations": [
+    {
+     "code": "A-006-04",
+     "qty": 196
+    }
+   ],
+   "qty": 196,
+   "spec": "6203 RZ"
+  },
+  {
+   "brand": "NSK",
+   "category": "轴承",
+   "key": "slow:NSK:6204DDUCM",
+   "locations": [
+    {
+     "code": "A-001-04",
+     "qty": 192
+    }
+   ],
+   "qty": 192,
+   "spec": "6204DDUCM"
+  },
+  {
+   "brand": "NSK",
+   "category": "轴承",
+   "key": "slow:NSK:6203DDUCM",
+   "locations": [
+    {
+     "code": "A-001-03",
+     "qty": 180
+    }
+   ],
+   "qty": 180,
+   "spec": "6203DDUCM"
+  },
+  {
+   "brand": "FGJ",
+   "category": "轴承",
+   "key": "slow:FGJ:UC204",
+   "locations": [
+    {
+     "code": "A仓库·D1库位",
+     "qty": 180
+    }
+   ],
+   "qty": 180,
+   "spec": "UC204"
+  },
+  {
+   "brand": "SL",
+   "category": "轴承",
+   "key": "slow:SL:1205",
+   "locations": [
+    {
+     "code": "A-005-04",
+     "qty": 172
+    }
+   ],
+   "qty": 172,
+   "spec": "1205"
+  },
+  {
+   "brand": "W&Z",
+   "category": "轴承",
+   "key": "slow:W&Z:6303-RZ",
+   "locations": [
+    {
+     "code": "A-006-05",
+     "qty": 170
+    }
+   ],
+   "qty": 170,
+   "spec": "6303-RZ"
+  }
+ ],
+ "slowWatchSummary": {
+  "countGe50NoSale": 86,
+  "qtyGe50NoSale": 9775
+ },
+ "topStock": [
+  {
+   "brand": "C&U",
+   "locations": [
+    {
+     "code": "A-008-03",
+     "qty": 600
+    }
+   ],
+   "qty": 600,
+   "soldOut": 0,
+   "spec": "608 R10-2Z/C0/H3BW3"
+  },
+  {
+   "brand": "W&Z",
+   "locations": [
+    {
+     "code": "A-007-05",
+     "qty": 350
+    }
+   ],
+   "qty": 350,
+   "soldOut": 0,
+   "spec": "6201"
+  },
+  {
+   "brand": "W&Z",
+   "locations": [
+    {
+     "code": "A-006-05",
+     "qty": 260
+    }
+   ],
+   "qty": 260,
+   "soldOut": 0,
+   "spec": "6202-RZ"
+  },
+  {
+   "brand": "NSK",
+   "locations": [
+    {
+     "code": "A-008-04",
+     "qty": 150
+    },
+    {
+     "code": "A-001-05",
+     "qty": 43
+    },
+    {
+     "code": "B-001-02",
+     "qty": 35
+    }
+   ],
+   "qty": 228,
+   "soldOut": 0,
+   "spec": "6304ZZCM"
+  },
+  {
+   "brand": "SKF",
+   "locations": [
+    {
+     "code": "B-001-05",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "soldOut": 0,
+   "spec": "16101-2Z"
+  },
+  {
+   "brand": "NTN",
+   "locations": [
+    {
+     "code": "A仓库·D2库位",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "soldOut": 0,
+   "spec": "6808JRZZ/5K"
+  },
+  {
+   "brand": "W&Z",
+   "locations": [
+    {
+     "code": "A-006-05",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "soldOut": 0,
+   "spec": "6003-RZ"
+  },
+  {
+   "brand": "NSK",
+   "locations": [
+    {
+     "code": "A-008-03",
+     "qty": 200
+    }
+   ],
+   "qty": 200,
+   "soldOut": 0,
+   "spec": "6004ZZC3E"
+  },
+  {
+   "brand": "NSK",
+   "locations": [
+    {
+     "code": "A-001-03",
+     "qty": 107
+    },
+    {
+     "code": "A-001-04",
+     "qty": 91
+    }
+   ],
+   "qty": 198,
+   "soldOut": 0,
+   "spec": "6205DDUCM"
+  },
+  {
+   "brand": "C&U",
+   "locations": [
+    {
+     "code": "A-006-04",
+     "qty": 196
+    }
+   ],
+   "qty": 196,
+   "soldOut": 0,
+   "spec": "6203 RZ"
+  },
+  {
+   "brand": "NSK",
+   "locations": [
+    {
+     "code": "A-001-04",
+     "qty": 192
+    }
+   ],
+   "qty": 192,
+   "soldOut": 0,
+   "spec": "6204DDUCM"
+  },
+  {
+   "brand": "NSK",
+   "locations": [
+    {
+     "code": "A-001-03",
+     "qty": 180
+    }
+   ],
+   "qty": 180,
+   "soldOut": 0,
+   "spec": "6203DDUCM"
+  }
+ ],
+ "sales": {
+  "rows": 16,
+  "qty": 75,
+  "last30Qty": 53,
+  "top": [
+   {
+    "brand": "NSK",
+    "lastAt": "2026-12-01T04:50:43.760619+00:00",
+    "qtyOut": 30,
+    "spec": "1208K",
+    "stockQty": 14,
+    "times": 1
+   },
+   {
+    "brand": "NSK",
+    "lastAt": "2026-12-18T06:59:15.992212+00:00",
+    "qtyOut": 6,
+    "spec": "RN206M",
+    "stockQty": 4,
+    "times": 2
+   },
+   {
+    "brand": "SKF",
+    "lastAt": "2026-11-24T10:08:47.546521+00:00",
+    "qtyOut": 6,
+    "spec": "6319-2Z/C3",
+    "stockQty": 1,
+    "times": 1
+   },
+   {
+    "brand": "SKF",
+    "lastAt": "2026-11-09T06:19:28.119948+00:00",
+    "qtyOut": 5,
+    "spec": "6209-2Z/C3",
+    "stockQty": 15,
+    "times": 1
+   },
+   {
+    "brand": "SKF",
+    "lastAt": "2026-11-09T06:19:58.598997+00:00",
+    "qtyOut": 5,
+    "spec": "6307-2Z/C3",
+    "stockQty": 0,
+    "times": 1
+   },
+   {
+    "brand": "无",
+    "lastAt": "2026-12-27T11:08:58.457127+00:00",
+    "qtyOut": 5,
+    "spec": "H318",
+    "stockQty": 9,
+    "times": 1
+   },
+   {
+    "brand": "ZWZ",
+    "lastAt": "2026-12-11T02:59:24.269566+00:00",
+    "qtyOut": 4,
+    "spec": "2217",
+    "stockQty": 2,
+    "times": 1
+   },
+   {
+    "brand": "NSK",
+    "lastAt": "2026-12-15T08:23:32.801415+00:00",
+    "qtyOut": 4,
+    "spec": "NU206 M",
+    "stockQty": 7,
+    "times": 1
+   },
+   {
+    "brand": "WXB",
+    "lastAt": "2026-11-10T06:25:34.486554+00:00",
+    "qtyOut": 2,
+    "spec": "22224 CA/W33",
+    "stockQty": 0,
+    "times": 1
+   },
+   {
+    "brand": "FAG",
+    "lastAt": "2026-11-24T10:08:47.546521+00:00",
+    "qtyOut": 2,
+    "spec": "32232",
+    "stockQty": 0,
+    "times": 1
+   },
+   {
+    "brand": "SKF",
+    "lastAt": "2026-12-01T06:30:31.30832+00:00",
+    "qtyOut": 2,
+    "spec": "6302-2Z/C3",
+    "stockQty": 68,
+    "times": 1
+   },
+   {
+    "brand": "TIMKEN",
+    "lastAt": "2026-11-10T12:06:50.706568+00:00",
+    "qtyOut": 1,
+    "spec": "23076KEM",
+    "stockQty": 0,
+    "times": 1
+   }
+  ],
+  "recent": [
+   {
+    "at": "2026-12-27T11:08:58.457127+00:00",
+    "brand": "无",
+    "note": "",
+    "qtyOut": 5,
+    "spec": "H318"
+   },
+   {
+    "at": "2026-12-18T06:59:15.992212+00:00",
+    "brand": "NSK",
+    "note": "",
+    "qtyOut": 4,
+    "spec": "RN206M"
+   },
+   {
+    "at": "2026-12-15T08:23:32.801415+00:00",
+    "brand": "NSK",
+    "note": "",
+    "qtyOut": 4,
+    "spec": "NU206 M"
+   },
+   {
+    "at": "2026-12-15T02:04:20.751456+00:00",
+    "brand": "NSK",
+    "note": "",
+    "qtyOut": 2,
+    "spec": "RN206M"
+   },
+   {
+    "at": "2026-12-14T02:36:21.842797+00:00",
+    "brand": "NTN",
+    "note": "",
+    "qtyOut": 1,
+    "spec": "22312 EMD1C3"
+   },
+   {
+    "at": "2026-12-11T02:59:24.269566+00:00",
+    "brand": "ZWZ",
+    "note": "",
+    "qtyOut": 4,
+    "spec": "2217"
+   },
+   {
+    "at": "2026-12-01T06:30:31.30832+00:00",
+    "brand": "SKF",
+    "note": "",
+    "qtyOut": 2,
+    "spec": "6302-2Z/C3"
+   },
+   {
+    "at": "2026-12-01T04:50:43.760619+00:00",
+    "brand": "NSK",
+    "note": "",
+    "qtyOut": 30,
+    "spec": "1208K"
+   },
+   {
+    "at": "2026-11-29T07:36:16.316203+00:00",
+    "brand": "NSK",
+    "note": "",
+    "qtyOut": 1,
+    "spec": "N317 EM"
+   },
+   {
+    "at": "2026-11-24T10:08:47.546521+00:00",
+    "brand": "SKF",
+    "note": "用户指令：SKF 6319-ZZC3 出 6 只",
+    "qtyOut": 6,
+    "spec": "6319-2Z/C3"
+   },
+   {
+    "at": "2026-11-24T10:08:47.546521+00:00",
+    "brand": "FAG",
+    "note": "用户指令：FAG 32232 出 2 只",
+    "qtyOut": 2,
+    "spec": "32232"
+   },
+   {
+    "at": "2026-11-10T12:08:25.574674+00:00",
+    "brand": "TIMKEN",
+    "note": "",
+    "qtyOut": 1,
+    "spec": "OH3076H"
+   }
+  ]
+ }
+}
