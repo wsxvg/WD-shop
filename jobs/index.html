@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潘怡文求职 · 杭嘉湖岗位</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#1a1d21;font:16px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:860px;margin:0 auto;padding:22px 16px 56px}
+h1{font-size:30px;margin:6px 0 2px}.sub{color:#6b7280;font-size:14px;margin-bottom:18px}
+.alert{background:#fef2f2;border:1px solid #fecaca;border-radius:16px;padding:16px 18px;margin-bottom:20px}
+.alert .t{color:#b91c1c;font-weight:800;font-size:19px}
+.alert p{margin:4px 0 0;font-size:15px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:10px 20px;font-size:17px;font-weight:600;min-height:46px;cursor:pointer;color:#374151}
+.tabs button.on{background:#1a1d21;color:#fff;border-color:#1a1d21}
+.tabs button .c{opacity:.65;font-weight:400;font-size:15px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.card .co{font-size:14px;color:#6b7280}
+.card .ti{font-size:19px;font-weight:800;line-height:1.4;margin:2px 0 6px}
+.plate{display:inline-block;font-size:13px;font-weight:800;padding:2px 10px;border-radius:6px;margin-right:6px;vertical-align:2px}
+.p-urgent{background:#fef2f2;color:#b91c1c}.p-nature{background:#f3f4f6;color:#374151}
+.rows{font-size:15px;color:#374151}
+.rows b{color:#1a1d21}
+.rows .dl{color:#b91c1c;font-weight:700}
+.note{color:#6b7280;font-size:14px;margin-top:6px}
+.pend{color:#92400e;font-size:14px;margin-top:2px}
+.apply{display:inline-block;margin-top:12px;background:#1a1d21;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:11px 26px;border-radius:12px;min-height:46px}
+.apply:active{opacity:.8}
+.sec{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px 18px;margin-top:22px}
+.sec h2{font-size:19px;margin:0 0 8px}
+.sec li{font-size:15px;margin:4px 0}
+.sec p{font-size:14px;color:#6b7280;margin:6px 0}
+.empty{color:#6b7280;text-align:center;padding:48px 0}
+.skel{background:#fff;border:1px solid #e5e7eb;border-radius:16px;height:150px;margin-bottom:14px}
+</style></head><body><div class="wrap">
+<h1>潘怡文求职</h1><div class="sub" id="sub">加载中…</div>
+<div id="alert"></div><div class="tabs" id="tabs"></div>
+<div id="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+<div id="extra"></div>
+</div><script>
+const CATS=[["priority","优先投递"],["nearby","就近可投"],["wide","放宽范围"]];
+let data=null,cur="priority";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function render(){
+  $("sub").textContent=data.profile+" · 更新 "+data.updatedAt+" · 共 "+data.jobs.length+" 个岗位";
+  const urg=data.jobs.filter(j=>j.urgent);
+  $("alert").innerHTML=urg.length?'<div class="alert"><div class="t">⏰ '+urg.length+' 个岗位 12月31日前截止，先投这些</div><p>'+esc(data.urgentNote)+'</p><p>'+urg.map(j=>esc(j.company)).join("、")+'</p></div>':"";
+  $("tabs").innerHTML=CATS.map(([k,n])=>'<button class="'+(cur===k?"on":"")+'" onclick="cur=\''+k+'\';render()">'+n+' <span class="c">'+data.jobs.filter(j=>j.group===k).length+'</span></button>').join("");
+  const list=data.jobs.filter(j=>j.group===cur);
+  $("list").innerHTML=list.length?list.map(j=>
+    '<div class="card"><div class="co">'+esc(j.company)+'</div>'+
+    '<div class="ti">'+(j.urgent?'<span class="plate p-urgent">12-31截止</span>':"")+'<span class="plate p-nature">'+esc(j.nature)+'</span>'+esc(j.title)+'</div>'+
+    '<div class="rows">📍 <b>'+esc(j.location)+'</b>　💰 <b>'+esc(j.salary)+'</b><br>🗓 作息：'+esc(j.schedule)+'　截止：<span class="'+(j.urgent?"dl":"")+'">'+esc(j.deadline)+'</span></div>'+
+    (j.note?'<div class="note">'+esc(j.note)+'</div>':"")+
+    (j.pending?'<div class="pend">投前确认：'+esc(j.pending)+'</div>':"")+
+    '<a class="apply" href="'+esc(j.link)+'" target="_blank" rel="noopener">去投递 →</a></div>'
+  ).join(""):'<div class="empty">这一组暂时没有岗位</div>';
+  $("extra").innerHTML='<div class="sec"><h2>投递前共性确认清单</h2><ul>'+data.checklist.map(c=>"<li>"+esc(c)+"</li>").join("")+'</ul><p>'+esc(data.excluded)+'</p><p>'+esc(data.blindspot)+'</p></div>';
+}
+async function load(){
+  const urls=["https://cdn.jsdelivr.net/gh/wsxvg/WD-shop@main/jobs/data.json","data.json"];
+  for(const u of urls){
+    try{
+      const r=await fetch(u,{cache:"no-store"});
+      if(r.ok){data=await r.json();render();return;}
+    }catch(e){}
+  }
+  $("list").innerHTML='<div class="empty">数据加载失败，刷新试试</div>';
+}
+load();
+</script></body></html>
