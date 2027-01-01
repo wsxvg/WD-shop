@@ -9,36 +9,8 @@
   "住宿、班车",
   "薪资构成、试用期、社保"
  ],
- "excluded": "本轮排除/待确认节选：中国物流杭州操作岗截止2027-01-11但专业未明列工商管理待确认；荣泰电工上市已核实但未明2027届；电科36所学历疑硕士；清波街道编外今日14:00、上城人才室内辅助今日24:00均有本科证书风险未入；汤氏供应链超圈未明2027届排除；养生堂销售通道/落点未判定。经验1年以上、985/211、硕士等旧排除不变。",
+ "excluded": "本轮排除/待确认：稠州银行湖州柜员12-30已截止；养生堂销售秋招10-31已关；青莲采购海盐超圈；顺丰航空需英语六级；荣泰未明2027届、中国物流专业未明列、电科36所学历未明、人保湖州专业未明列、兄弟科技学历专业未查、上交桐乡综合管理用工未明，均待确认未入。经验1年以上、985/211、硕士等旧排除不变。",
  "jobs": [
-  {
-   "company": "传化集团",
-   "deadline": "2026-12-31",
-   "group": "priority",
-   "link": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5B9723515B44190BE0653A68DD0E9B18",
-   "location": "杭州",
-   "nature": "民营500强/上市公司体系",
-   "note": "2027届本科、专业不限",
-   "pending": "专升本认定 / 双休",
-   "salary": "未公开",
-   "schedule": "未公开",
-   "title": "人力管培 / 物流供应链管培",
-   "urgent": true
-  },
-  {
-   "company": "杭州市实业投资集团",
-   "deadline": "2026-12-31",
-   "group": "priority",
-   "link": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=6025FA5AA04978B4E0653A68DD0E9B18",
-   "location": "杭州拱墅",
-   "nature": "市属国企",
-   "note": "本科专业不限含工商管理；51job网申",
-   "pending": "子公司岗位专业 / 专升本认定（登录确认）",
-   "salary": "五险一金，薪资未公开",
-   "schedule": "未公开",
-   "title": "2027校招综合/管培岗（招160人）",
-   "urgent": true
-  },
   {
    "company": "金华银行",
    "deadline": "招满即止（名额未判定）",
@@ -51,20 +23,6 @@
    "salary": "未公开",
    "schedule": "未公开，网点轮休须问",
    "title": "柜面服务（15人）",
-   "urgent": true
-  },
-  {
-   "company": "嘉兴凯宜医院",
-   "deadline": "2026-12-31 17:00",
-   "group": "priority",
-   "link": "https://www.fenbi.com/page/fenxiaozhaokaodetail/26/3818/471364349490176",
-   "location": "嘉兴",
-   "nature": "派遣（宁波乐泽）",
-   "note": "大专专业不限，宁波乐泽派遣，简历发 513881666@qq.com",
-   "pending": "2027在校能否签派遣 / 排班是否双休",
-   "salary": "年薪约10万含社保",
-   "schedule": "每周双休或轮班",
-   "title": "客服",
    "urgent": true
   },
   {
@@ -164,20 +122,6 @@
    "schedule": "双休",
    "title": "外贸助理",
    "urgent": false
-  },
-  {
-   "company": "浙江省国际贸易集团有限公司",
-   "deadline": "2026-12-31（网申9-12月，推定今日最后一天）",
-   "group": "priority",
-   "link": "https://recruit.zibchina.com/campus.html",
-   "location": "杭州为主/嘉兴有成员单位",
-   "nature": "省属国企",
-   "note": "2027校招100+职位，专业含工商管理/供应链，逐岗待登录确认，最多投5个",
-   "pending": "逐岗地点学历/确切截止/专升本/双休",
-   "salary": "未公开",
-   "schedule": "未公开",
-   "title": "2027校招管培/综合职能/商贸流通岗",
-   "urgent": true
   },
   {
    "company": "咸亨国际科技股份有限公司",
@@ -738,9 +682,107 @@
    "schedule": "未公开",
    "title": "人力管培生（集团HR团队，可转正）",
    "urgent": false
+  },
+  {
+   "company": "上海南泵流体机械有限公司",
+   "title": "实习生助理",
+   "group": "nearby",
+   "location": "湖州南浔区",
+   "nature": "民营（规模小）",
+   "note": "大专经验不限实习，行政/销售仓库对接",
+   "pending": "转正/社保/具体镇通勤（登录确认）",
+   "salary": "3000-4000（摘要）",
+   "schedule": "单休 8:00-16:30",
+   "deadline": "未公开",
+   "link": "https://www.zhaopin.com/jobdetail/CCL1508411720J40888696411.htm",
+   "urgent": false
+  },
+  {
+   "company": "浙江省机电集团有限公司",
+   "title": "其他职能类（电子商务/国贸/营销）",
+   "group": "wide",
+   "location": "杭州为主/湖州等",
+   "nature": "省属国企",
+   "note": "2027届大专+，电子商务对口，招140+人",
+   "pending": "岗位表具体岗/地/邮箱/截止",
+   "salary": "未公开",
+   "schedule": "未公开",
+   "deadline": "未公开，尽快报名",
+   "link": "https://www.gaoxiaojob.com/announcement/detail/450972.html",
+   "urgent": false
+  },
+  {
+   "company": "萧山农商银行",
+   "title": "运营综合岗 / 营销培训生",
+   "group": "wide",
+   "location": "杭州萧山",
+   "nature": "农商行",
+   "note": "2027校招本科专业不限",
+   "pending": "非浙大投递入口/截止，先电话确认",
+   "salary": "未公开",
+   "schedule": "未公开",
+   "deadline": "未公开",
+   "link": "http://www.ccea.zju.edu.cn/2026/1215/c56374a3238779/page.htm",
+   "urgent": false
+  },
+  {
+   "company": "益丰集团",
+   "title": "人力储干 / 行政采购储干 / 营商储干",
+   "group": "wide",
+   "location": "未公开（选意向城市）",
+   "nature": "上市连锁药店",
+   "note": "2024-2027届本科，工商管理对口，年薪18万起简章",
+   "pending": "浙江岗位/分配城市（登录确认）",
+   "salary": "年薪18万起（简章）",
+   "schedule": "未公开，门店轮岗",
+   "deadline": "未公开",
+   "link": "https://yfdyf3.zhiye.com",
+   "urgent": false
+  },
+  {
+   "company": "振德医疗用品股份有限公司",
+   "title": "运营专员（2027届）J11061",
+   "group": "wide",
+   "location": "杭州余杭区",
+   "nature": "上市公司603301",
+   "note": "本科电子商务/营销优先",
+   "pending": "官网仍开放/双休",
+   "salary": "未公开",
+   "schedule": "未公开",
+   "deadline": "未公开",
+   "link": "http://watchjobs.net/zh/explore/job/c1890-a7ef5302ab2085a0/%E8%BF%90%E8%90%A5%E4%B8%93%E5%91%98-2027%E5%B1%8A-J11061-%E6%8C%AF%E5%BE%B7%E5%8C%BB%E7%96%97",
+   "urgent": false
+  },
+  {
+   "company": "美团（北京三快）",
+   "title": "食杂零售管培生（快乐猴）",
+   "group": "wide",
+   "location": "杭州（另北京/广州）",
+   "nature": "上市公司",
+   "note": "2027届本科专业不限招100人，竞争强",
+   "pending": "杭州意向/全国分配",
+   "salary": "未公开",
+   "schedule": "未公开，门店一线",
+   "deadline": "未公开",
+   "link": "https://zhaopin.meituan.com/web/trainee",
+   "urgent": false
+  },
+  {
+   "company": "中国人寿保险股份有限公司杭州市拱墅支公司",
+   "title": "行政助理（招3人）",
+   "group": "wide",
+   "location": "杭州拱墅区",
+   "nature": "国企上市支公司",
+   "note": "大专应届可投，双休",
+   "pending": "劳动合同主体/社保/防代理制（登录确认）",
+   "salary": "5000-8000（摘要）",
+   "schedule": "双休 8:30-17:30",
+   "deadline": "未公开",
+   "link": "https://www.zhaopin.com/jobdetail/CCL1411957980J40386385805.htm",
+   "urgent": false
   }
  ],
  "profile": "潘怡文 · 2027届专升本工商管理 / 专科电子商务 · CET-4 515 · 常住德清新市 · 双休优先、单休不排斥",
- "updatedAt": "2026-12-31",
- "urgentNote": "今天12月31日截止：传化、杭实集团、浙江国贸（网申推定今日最后一天）全天，嘉兴凯宜17:00，先投这四岗；金华银行柜面招满即止抢投（嘉兴/湖州有岗，投rlzybzp@jhccb.com.cn）。联华华商截止已核实为2027-07-12不急。专升本认定和作息投递时同时问HR，不要等确认完再投。"
+ "updatedAt": "2027-01-01",
+ "urgentNote": "12-31截止4岗（传化/杭实/凯宜/浙江国贸）已移出，是否已投未知。金华银行柜面招满即止仍抢投（嘉兴/湖州有岗，投rlzybzp@jhccb.com.cn）。新增7岗重点先看：省机电电子商务职能类、益丰储干（确认浙江落点）、萧山农商（先电话确认非浙大入口）。中国物流杭州操作岗1-11截止但专业未明列工商管理，优先级低。"
 }
